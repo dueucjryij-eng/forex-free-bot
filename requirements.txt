@@ -2,3 +2,6 @@ streamlit
 numpy
 pillow
 requests
+pandas
+yfinance
+plotly
